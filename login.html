@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Login & Signup | Stackly</title>
+
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page-body">
+    <!-- Premium Preloader -->
+    <div class="preloader-overlay">
+        <div class="loader">
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="line"></div>
+        </div>
+    </div>
+
+    <!-- Premium Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="assets/stacklylogo.webp" alt="Stackly Logo" class="brand-logo"></a>
+            </div>
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a href="index.html#home" class="dropdown-link">Home <ion-icon
+                            name="chevron-down-outline"></ion-icon></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="Aboutus.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="login-btn active">Login</a>
+                <a href="Dashboard.html" class="dashboard-btn">Dashboard</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <button class="close-menu">
+            <ion-icon name="close-outline"></ion-icon>
+        </button>
+        <div class="mobile-nav-content">
+            <div class="mobile-logo">
+                <img src="assets/stacklylogo.webp" alt="Stackly Logo" class="brand-logo">
+            </div>
+            <ul class="mobile-nav-links">
+                <li class="dropdown">
+                    <a href="index.html#home" class="dropdown-link">Home <ion-icon
+                            name="chevron-down-outline"></ion-icon></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="Aboutus.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+            </ul>
+            <div class="mobile-nav-actions">
+                <a href="login.html" class="mobile-login-btn">Login</a>
+                <a href="Dashboard.html" class="mobile-dashboard-btn">Dashboard</a>
+            </div>
+        </div>
+    </div>
+
+    <main class="login-main">
+        <section class="log-hero">
+            <div class="log-container">
+                <div class="log-content-wrapper">
+                    <!-- Left: Visual/Intro -->
+                    <div class="log-visual-panel">
+                        <img src="toWEBP (21)/banner-women.webp" alt="Stackly Security" class="log-bg-img">
+                        <div class="log-visual-overlay">
+                            <h2>The future of finance is <span>here.</span></h2>
+                            <p>Join over 10 million users managing their wealth with Stackly's bank-grade security and
+                                lightning-fast processing.</p>
+                            <div class="log-visual-badges">
+                                <div class="log-badge">
+                                    <ion-icon name="shield-checkmark-outline"></ion-icon>
+                                    <span>Bank-Grade Security</span>
+                                </div>
+                                <div class="log-badge">
+                                    <ion-icon name="flash-outline"></ion-icon>
+                                    <span>Instant Processing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Forms -->
+                    <div class="log-form-panel">
+                        <div class="log-form-container">
+                            <!-- Toggle Tabs -->
+                            <div class="log-tabs">
+                                <button class="log-tab active" data-target="login">Login</button>
+                                <button class="log-tab" data-target="signup">Signup</button>
+                                <div class="tab-indicator"></div>
+                            </div>
+
+                            <!-- Login Form -->
+                            <div class="log-form-box active" id="login-form">
+                                <div class="log-form-header">
+                                    <h3>Welcome Back</h3>
+                                    <p>Enter your credentials to access your account.</p>
+                                </div>
+                                <form action="#" class="log-main-form"
+                                    onsubmit="event.preventDefault(); window.location.href='404index.html';">
+                                    <div class="co-input-group">
+                                        <label>Email Address</label>
+                                        <input type="email" placeholder="name@company.com" required>
+                                    </div>
+                                    <div class="co-input-group">
+                                        <div class="label-flex">
+                                            <label>Password</label>
+                                            <a href="#" class="forgot-link">Forgot?</a>
+                                        </div>
+                                        <div class="password-wrapper">
+                                            <input type="password" placeholder="••••••••" required>
+                                            <button type="button" class="toggle-pass"><ion-icon
+                                                    name="eye-outline"></ion-icon></button>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="dashboard-btn"
+                                        style="width: 100%; border: none; cursor: pointer;">Login to Account</button>
+                                </form>
+                                <div class="log-social-sep">
+                                    <span>Or continue with</span>
+                                </div>
+
+                            </div>
+
+                            <!-- Signup Form -->
+                            <div class="log-form-box" id="signup-form">
+                                <div class="log-form-header">
+                                    <h3>Create Account</h3>
+                                    <p>Get started with your free account today.</p>
+                                </div>
+                                <form action="#" class="log-main-form"
+                                    onsubmit="event.preventDefault(); window.location.href='404index.html';">
+                                    <div class="log-form-row">
+                                        <div class="co-input-group">
+                                            <label>First Name</label>
+                                            <input type="text" placeholder="John" required>
+                                        </div>
+                                        <div class="co-input-group">
+                                            <label>Last Name</label>
+                                            <input type="text" placeholder="Doe" required>
+                                        </div>
+                                    </div>
+                                    <div class="co-input-group">
+                                        <label>Email Address</label>
+                                        <input type="email" placeholder="name@company.com" required>
+                                    </div>
+                                    <div class="co-input-group">
+                                        <label>Create Password</label>
+                                        <div class="password-wrapper">
+                                            <input type="password" placeholder="Min. 8 characters" required>
+                                            <button type="button" class="toggle-pass"><ion-icon
+                                                    name="eye-outline"></ion-icon></button>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="dashboard-btn"
+                                        style="width: 100%; border: none; cursor: pointer;">Get Started</button>
+                                </form>
+                                <div class="log-social-sep">
+                                    <span>Or sign up with</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+    </main>
+
+    <footer class="premium-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <img src="assets/stacklylogo.webp" alt="Stackly footer logo" class="footer-logo">
+                <p class="footer-about">
+                    Stackly is a next-generation payment gateway infrastructure provider, empowering global commerce
+                    with lightning-fast unified processing and bank-grade security.
+                </p>
+                <div class="social-icons">
+                    <a href="404index.html"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="404index.html"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="404index.html"><ion-icon name="logo-instagram"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="Aboutus.html">About us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="ContactUs.html">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <ion-icon name="location-outline"></ion-icon>
+                    <span>Aiswrya Complex, Coimbatore,<br>Tamil Nadu, India</span>
+                </div>
+                <div class="contact-item">
+                    <ion-icon name="call-outline"></ion-icon>
+                    <span>+91 98765 43210</span>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Stay updated with the latest in payment technology.</p>
+                <form class="footer-form" onsubmit="event.preventDefault(); window.location.href='404.html';">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit"><ion-icon name="arrow-forward-outline"></ion-icon></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Stackly Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Form Toggle Logic
+        const tabs = document.querySelectorAll('.log-tab');
+        const boxes = document.querySelectorAll('.log-form-box');
+        const indicator = document.querySelector('.tab-indicator');
+
+        tabs.forEach((tab, index) => {
+            tab.addEventListener('click', () => {
+                // Update tabs
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                // Move indicator
+                indicator.style.left = `${index * 50}%`;
+
+                // Show target box
+                const target = tab.getAttribute('data-target');
+                boxes.forEach(box => {
+                    box.classList.remove('active');
+                    if (box.id === `${target}-form`) {
+                        box.classList.add('active');
+                        gsap.from(box, { y: 20, opacity: 0, duration: 0.5, ease: "power2.out" });
+                    }
+                });
+            });
+        });
+
+        // Toggle Password Visibility
+        document.querySelectorAll('.toggle-pass').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const input = btn.previousElementSibling;
+                const icon = btn.querySelector('ion-icon');
+                if (input.type === 'password') {
+                    input.type = 'text';
+                    icon.setAttribute('name', 'eye-off-outline');
+                } else {
+                    input.type = 'password';
+                    icon.setAttribute('name', 'eye-outline');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

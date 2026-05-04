@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Stackly</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/stacklylogo.webp">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+
+    <style>
+        :root {
+            --primary: #4facfe;
+            --secondary: #00f2fe;
+            --accent: #f093fb;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg-light: #f8fafc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* Airy Light Mesh Background */
+        .mesh-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background:
+                radial-gradient(at 0% 0%, rgba(79, 172, 254, 0.2) 0, transparent 50%),
+                radial-gradient(at 50% 0%, rgba(240, 147, 251, 0.2) 0, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(0, 242, 254, 0.2) 0, transparent 50%),
+                radial-gradient(at 0% 100%, rgba(240, 147, 251, 0.2) 0, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(79, 172, 254, 0.2) 0, transparent 50%);
+            background-size: 200% 200%;
+            animation: meshMove 15s ease infinite alternate;
+        }
+
+        @keyframes meshMove {
+            0% {
+                background-position: 0% 0%;
+            }
+
+            100% {
+                background-position: 100% 100%;
+            }
+        }
+
+        .error-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 40px;
+            padding: 60px 40px;
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .error-code {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(6rem, 15vw, 10rem);
+            font-weight: 900;
+            line-height: 1;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(1.8rem, 5vw, 2.8rem);
+            margin-bottom: 20px;
+            color: var(--text-main);
+            letter-spacing: -0.02em;
+        }
+
+        p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 480px;
+            margin: 0 auto 40px;
+            line-height: 1.6;
+        }
+
+        .btn-home {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: #2563eb;
+            /* Solid color fallback */
+            background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+            color: #ffffff !important;
+            padding: 20px 45px;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.3);
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 100;
+            opacity: 1 !important;
+            /* Ensure visibility */
+        }
+
+        .btn-home:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 30px 60px rgba(37, 99, 235, 0.4);
+            background: linear-gradient(135deg, #1d4ed8 0%, #4338ca 100%);
+        }
+
+        .btn-home ion-icon {
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="mesh-bg"></div>
+
+    <div class="error-card">
+        <div class="error-code">404</div>
+        <h2>Oops! Page Not Found</h2>
+        <p>It seems you've wandered off the track. The page you're looking for doesn't exist or has been moved to a new
+            vault.</p>
+
+        <a href="index.html" class="btn-home">
+            <ion-icon name="home-outline"></ion-icon>
+            <span>Back to Home</span>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tl = gsap.timeline();
+
+            tl.from(".error-card", {
+                duration: 1,
+                y: 50,
+                opacity: 0,
+                ease: "power3.out"
+            })
+                .from(".error-code", {
+                    duration: 0.8,
+                    scale: 0.5,
+                    opacity: 0,
+                    ease: "back.out(1.7)"
+                }, "-=0.5")
+                .from("h2, p", {
+                    duration: 0.8,
+                    y: 20,
+                    opacity: 0,
+                    stagger: 0.2,
+                    ease: "power2.out"
+                }, "-=0.3");
+
+            // The button is not animated with GSAP to ensure it is always visible immediately if JS fails or delays
+        });
+    </script>
+</body>
+
+</html>

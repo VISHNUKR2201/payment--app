@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Customer Dashboard | Stackly Financial</title>
+
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dash-body">
+    <!-- Premium Preloader -->
+    <div class="preloader-overlay">
+        <div class="loader">
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="line"></div>
+        </div>
+    </div>
+
+    <!-- Premium Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="assets/stacklylogo.webp" alt="Stackly Logo" class="brand-logo"></a>
+            </div>
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a href="index.html#home" class="dropdown-link">Home <ion-icon
+                            name="chevron-down-outline"></ion-icon></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="Aboutus.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="Dashboard.html" class="dashboard-btn active">Dashboard</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <button class="close-menu">
+            <ion-icon name="close-outline"></ion-icon>
+        </button>
+        <div class="mobile-nav-content">
+            <div class="mobile-logo">
+                <img src="assets/stacklylogo.webp" alt="Stackly Logo" class="brand-logo">
+            </div>
+            <ul class="mobile-nav-links">
+                <li class="dropdown">
+                    <a href="index.html#home" class="dropdown-link">Home <ion-icon
+                            name="chevron-down-outline"></ion-icon></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="Aboutus.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+            </ul>
+            <div class="mobile-nav-actions">
+                <a href="login.html" class="mobile-login-btn">Login</a>
+                <a href="Dashboard.html" class="mobile-dashboard-btn">Dashboard</a>
+            </div>
+        </div>
+    </div>
+
+    <main class="dash-main">
+        <div class="container">
+            <!-- Dashboard Header / Welcome -->
+            <header class="dash-welcome">
+                <div class="welcome-text">
+                    <h1>Welcome back, <span>Marvel!</span></h1>
+                    <p>Here's what's happening with your accounts today.</p>
+                </div>
+                <div class="dash-quick-actions">
+                    <a href="404.html" class="action-btn primary"><ion-icon name="add-outline"></ion-icon> Top
+                        Up</a>
+                    <a href="404.html" class="action-btn secondary"><ion-icon
+                            name="paper-plane-outline"></ion-icon> Send Money</a>
+                </div>
+            </header>
+
+            <!-- Stats Overview -->
+            <div class="dash-stats-grid">
+                <div class="dash-card stat-card">
+                    <div class="card-head">
+                        <span>Total Balance</span>
+                        <ion-icon name="wallet-outline" class="i-blue"></ion-icon>
+                    </div>
+                    <div class="card-body">
+                        <h2>$45,280.50</h2>
+                        <span class="trend up"><ion-icon name="trending-up-outline"></ion-icon> +12.5%</span>
+                    </div>
+                </div>
+                <div class="dash-card stat-card">
+                    <div class="card-head">
+                        <span>Total Income</span>
+                        <ion-icon name="arrow-down-circle-outline" class="i-green"></ion-icon>
+                    </div>
+                    <div class="card-body">
+                        <h2>$12,400.00</h2>
+                        <span class="trend up"><ion-icon name="trending-up-outline"></ion-icon> +8.2%</span>
+                    </div>
+                </div>
+                <div class="dash-card stat-card">
+                    <div class="card-head">
+                        <span>Total Expenses</span>
+                        <ion-icon name="arrow-up-circle-outline" class="i-red"></ion-icon>
+                    </div>
+                    <div class="card-body">
+                        <h2>$3,150.25</h2>
+                        <span class="trend down"><ion-icon name="trending-down-outline"></ion-icon> -2.4%</span>
+                    </div>
+                </div>
+                <div class="dash-card stat-card">
+                    <div class="card-head">
+                        <span>Savings Goal</span>
+                        <ion-icon name="star-outline" class="i-yellow"></ion-icon>
+                    </div>
+                    <div class="card-body">
+                        <h2>75%</h2>
+                        <div class="progress-bar">
+                            <div class="fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Graphs & Charts -->
+            <div class="dash-charts-grid">
+                <div class="dash-card chart-container">
+                    <div class="card-head">
+                        <h3>Finance Overview</h3>
+                        <select class="dash-select" id="periodSelector">
+                            <option value="7">Last 7 Days</option>
+                            <option value="30">Last 30 Days</option>
+                        </select>
+                    </div>
+                    <div class="canvas-wrap">
+                        <canvas id="financeChart"></canvas>
+                    </div>
+                </div>
+                <div class="dash-card chart-container">
+                    <div class="card-head">
+                        <h3>Spending Categories</h3>
+                    </div>
+                    <div class="canvas-wrap">
+                        <canvas id="spendingChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Transactions Table -->
+            <div class="dash-card table-card">
+                <div class="card-head">
+                    <h3>Recent Transactions</h3>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+                <div class="table-wrap">
+                    <table class="dash-table">
+                        <thead>
+                            <tr>
+                                <th>Transaction</th>
+                                <th>Category</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="t-info">
+                                        <div class="t-icon"><ion-icon name="logo-apple"></ion-icon></div>
+                                        <span>Apple Store</span>
+                                    </div>
+                                </td>
+                                <td>Technology</td>
+                                <td>Mar 12, 2026</td>
+                                <td class="neg">-$999.00</td>
+                                <td><span class="status complete">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="t-info">
+                                        <div class="t-icon"><ion-icon name="restaurant-outline"></ion-icon></div>
+                                        <span>Uber Eats</span>
+                                    </div>
+                                </td>
+                                <td>Food & Dining</td>
+                                <td>Mar 11, 2026</td>
+                                <td class="neg">-$42.50</td>
+                                <td><span class="status complete">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="t-info">
+                                        <div class="t-icon"><ion-icon name="arrow-down-outline"
+                                                style="background: #dcfce7; color: #166534;"></ion-icon></div>
+                                        <span>Salary Deposit</span>
+                                    </div>
+                                </td>
+                                <td>Income</td>
+                                <td>Mar 01, 2026</td>
+                                <td class="pos">+$5,000.00</td>
+                                <td><span class="status complete">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="t-info">
+                                        <div class="t-icon"><ion-icon name="car-outline"></ion-icon></div>
+                                        <span>Tesla Inc.</span>
+                                    </div>
+                                </td>
+                                <td>Subscription</td>
+                                <td>Feb 28, 2026</td>
+                                <td class="neg">-$12.00</td>
+                                <td><span class="status pending">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="premium-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <img src="assets/stacklylogo.webp" alt="Stackly footer logo" class="footer-logo">
+                <p class="footer-about">
+                    Stackly is a next-generation payment gateway infrastructure provider, empowering global commerce
+                    with lightning-fast unified processing and bank-grade security.
+                </p>
+                <div class="social-icons">
+                    <a href="404index.html"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="404index.html"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="404index.html"><ion-icon name="logo-instagram"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="Aboutus.html">About us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="ContactUs.html">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <div class="contact-item">
+                    <ion-icon name="call-outline"></ion-icon>
+                    <span>+91 98765 43210</span>
+                </div>
+                <div class="contact-item">
+                    <ion-icon name="mail-outline"></ion-icon>
+                    <span>hello@stackly.com
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Stackly Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Charts Initialization
+        const ctx = document.getElementById('financeChart').getContext('2d');
+        const spendingCtx = document.getElementById('spendingChart').getContext('2d');
+        const periodSelector = document.getElementById('periodSelector');
+
+        const financeData = {
+            7: {
+                labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+                income: [3000, 4500, 3200, 5000, 7000, 6500, 8000],
+                expenses: [1500, 2000, 1800, 3500, 2500, 1000, 1200]
+            },
+            30: {
+                labels: ['Week 1', 'Week 2', 'Week 3', 'Week 4'],
+                income: [15000, 18000, 21000, 19000],
+                expenses: [8000, 9500, 11000, 10500]
+            }
+        };
+
+        const financeChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: financeData[7].labels,
+                datasets: [{
+                    label: 'Income',
+                    data: financeData[7].income,
+                    borderColor: '#2563eb',
+                    backgroundColor: 'rgba(37, 99, 235, 0.1)',
+                    fill: true,
+                    tension: 0.4
+                }, {
+                    label: 'Expenses',
+                    data: financeData[7].expenses,
+                    borderColor: '#ef4444',
+                    backgroundColor: 'transparent',
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'bottom' }
+                }
+            }
+        });
+
+        periodSelector.addEventListener('change', (e) => {
+            const period = e.target.value;
+            const newData = financeData[period];
+
+            financeChart.data.labels = newData.labels;
+            financeChart.data.datasets[0].data = newData.income;
+            financeChart.data.datasets[1].data = newData.expenses;
+            financeChart.update();
+        });
+
+        new Chart(spendingCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Food', 'Tech', 'Travel', 'Leisure'],
+                datasets: [{
+                    data: [25, 45, 15, 15],
+                    backgroundColor: ['#2563eb', '#10b981', '#f59e0b', '#ef4444'],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'bottom' }
+                },
+                cutout: '70%'
+            }
+        });
+    </script>
+</body>
+
+</html>

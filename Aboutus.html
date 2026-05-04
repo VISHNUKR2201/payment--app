@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>About Us | Stackly</title>
+
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Premium Preloader -->
+    <div class="preloader-overlay">
+        <div class="loader">
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="text"><span>STACKLY</span></div>
+            <div class="line"></div>
+        </div>
+    </div>
+
+    <!-- Premium Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="assets/stacklylogo.webp" alt="Stackly Logo" class="brand-logo"></a>
+            </div>
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a href="index.html#home" class="dropdown-link">Home <ion-icon
+                            name="chevron-down-outline"></ion-icon></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="Aboutus.html" class="active">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="Dashboard.html" class="dashboard-btn">Dashboard</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <button class="close-menu">
+            <ion-icon name="close-outline"></ion-icon>
+        </button>
+        <div class="mobile-nav-content">
+            <div class="mobile-logo">
+                <img src="assets/stacklylogo.webp" alt="Stackly Logo" class="brand-logo">
+            </div>
+            <ul class="mobile-nav-links">
+                <li class="dropdown">
+                    <a href="index.html#home" class="dropdown-link">Home <ion-icon
+                            name="chevron-down-outline"></ion-icon></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="Aboutus.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+            </ul>
+            <div class="mobile-nav-actions">
+                <a href="login.html" class="mobile-login-btn">Login</a>
+                <a href="Dashboard.html" class="mobile-dashboard-btn">Dashboard</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- About Hero Section -->
+        <section class="a-hero reveal">
+            <div class="bg-blob" style="top: -10%; left: -10%;"></div>
+            <div class="bg-blob" style="bottom: -20%; right: -10%; background: radial-gradient(circle, rgba(20, 184, 166, 0.05) 0%, rgba(20, 184, 166, 0) 70%);"></div>
+            <div class="s-container">
+                <div class="a-hero-content stagger-reveal">
+                    <span class="s-badge blue-grad text-white" style="color: white; padding: 0.8rem 2rem;">Our Story</span>
+                    <h1 class="h-main-title">Empowering the Future of <br><span class="text-accent-blue">Global Commerce.</span></h1>
+                    <p class="h-subtitle" style="max-width: 65rem; margin: 0 auto;">We are dedicated to building the infrastructure that powers the next generation of financial
+                        services, making payments seamless for everyone, everywhere.</p>
+                    <div class="hero-scroll-indicator float-anim" style="margin-top: 4rem; font-size: 3rem; color: var(--accent-blue);">
+                        <ion-icon name="chevron-down-outline"></ion-icon>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section class="a-story s-container reveal">
+            <div class="s-hero-grid" style="align-items: center; gap: 8rem;">
+                <div class="a-story-visual s-hero-visual float-anim">
+                    <div class="visual-wrapper" style="position: relative;">
+                        <img src="toWEBP (21)/banner-women.webp" alt="Our Journey" class="s-main-img" style="border-radius: 3rem; box-shadow: 0 40px 80px rgba(0,0,0,0.15);">
+                        <div class="glass-card" style="position: absolute; bottom: -3rem; right: -3rem; padding: 3rem; background: rgba(255,255,255,0.8);">
+                            <h2 style="font-size: 4rem; color: var(--accent-blue);">8+</h2>
+                            <p style="font-size: 1.4rem; font-weight: 700;">Years of Innovation</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="a-story-text s-hero-content">
+                    <span class="s-badge" style="background: rgba(37, 99, 235, 0.1); color: #2563eb; padding: 0.8rem 2rem;">Our Journey</span>
+                    <h2 class="h-main-title" style="font-size: 5rem;">Built by Innovators, <br><span class="text-accent-blue">For the World.</span></h2>
+                    <p class="h-subtitle">Founded with a vision to eliminate the borders of traditional banking, Stackly started as a small
+                        team of engineers in search of a better way to move money.</p>
+                    <p class="h-subtitle">Today, we process millions of transactions daily, enabling businesses to scale globally with
+                        bank-grade security and lightning-fast speed.</p>
+                    <div class="a-story-stats" style="margin-top: 4rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem;">
+                        <div class="a-stat-item glass-card" style="padding: 2rem; text-align: center; background: white;">
+                            <h3 style="font-size: 3rem; color: var(--accent-blue);">2018</h3>
+                            <p style="font-weight: 600;">Founded</p>
+                        </div>
+                        <div class="a-stat-item glass-card" style="padding: 2rem; text-align: center; background: white;">
+                            <h3 style="font-size: 3rem; color: var(--accent-blue);">500+</h3>
+                            <p style="font-weight: 600;">Experts</p>
+                        </div>
+                        <div class="a-stat-item glass-card" style="padding: 2rem; text-align: center; background: white;">
+                            <h3 style="font-size: 3rem; color: var(--accent-blue);">99.9%</h3>
+                            <p style="font-weight: 600;">Uptime</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values Section -->
+        <section class="a-values s-benefits reveal" style="padding: 12rem 0; background: #f8fafc; position: relative; overflow: hidden;">
+            <div class="bg-blob" style="top: 50%; left: 50%; transform: translate(-50%, -50%); width: 80rem; height: 80rem; opacity: 0.3;"></div>
+            <div class="s-container">
+                <div class="s-benefits-text" style="text-align: center; max-width: 80rem; margin: 0 auto 8rem;">
+                    <span class="s-badge teal-grad" style="color: white; padding: 0.8rem 2rem;">Core Values</span>
+                    <h1 class="h-main-title">The Principles That <br><span class="text-accent-teal">Drive Us Forward.</span></h1>
+                    <p class="h-subtitle">Our culture is built on a foundation of trust, technical excellence, and a relentless focus on
+                        the customer experience.</p>
+                </div>
+
+                <div class="s-benefits-cards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr)); gap: 3rem;">
+                    <div class="s-benefit-card glass-card" style="padding: 4rem; background: white; transition: 0.4s;">
+                        <div class="s-card-icon" style="width: 7rem; height: 7rem; border-radius: 2rem; display: flex; align-items: center; justify-content: center; font-size: 3rem; background: rgba(16, 185, 129, 0.1); color: #10b981; margin-bottom: 3rem;"><ion-icon
+                                name="shield-checkmark-outline"></ion-icon></div>
+                        <h3 style="font-size: 2.4rem; margin-bottom: 1.5rem;">Security First</h3>
+                        <p style="font-size: 1.6rem; color: #64748b;">We maintain the highest standards of data protection and regulatory compliance.</p>
+                    </div>
+                    <div class="s-benefit-card glass-card" style="padding: 4rem; background: white; transition: 0.4s;">
+                        <div class="s-card-icon" style="width: 7rem; height: 7rem; border-radius: 2rem; display: flex; align-items: center; justify-content: center; font-size: 3rem; background: rgba(245, 158, 11, 0.1); color: #f59e0b; margin-bottom: 3rem;"><ion-icon
+                                name="flash-outline"></ion-icon></div>
+                        <h3 style="font-size: 2.4rem; margin-bottom: 1.5rem;">Velocity</h3>
+                        <p style="font-size: 1.6rem; color: #64748b;">We move fast to solve problems and deliver value to our users every single day.</p>
+                    </div>
+                    <div class="s-benefit-card glass-card" style="padding: 4rem; background: white; transition: 0.4s;">
+                        <div class="s-card-icon" style="width: 7rem; height: 7rem; border-radius: 2rem; display: flex; align-items: center; justify-content: center; font-size: 3rem; background: rgba(99, 102, 241, 0.1); color: #6366f1; margin-bottom: 3rem;"><ion-icon
+                                name="people-outline"></ion-icon></div>
+                        <h3 style="font-size: 2.4rem; margin-bottom: 1.5rem;">Customer Obsession</h3>
+                        <p style="font-size: 1.6rem; color: #64748b;">Every decision we make starts with what's best for the people who use our platform.</p>
+                    </div>
+                    <div class="s-benefit-card glass-card" style="padding: 4rem; background: white; transition: 0.4s;">
+                        <div class="s-card-icon" style="width: 7rem; height: 7rem; border-radius: 2rem; display: flex; align-items: center; justify-content: center; font-size: 3rem; background: rgba(236, 72, 153, 0.1); color: #ec4899; margin-bottom: 3rem;"><ion-icon
+                                name="bulb-outline"></ion-icon></div>
+                        <h3 style="font-size: 2.4rem; margin-bottom: 1.5rem;">Innovation</h3>
+                        <p style="font-size: 1.6rem; color: #64748b;">We challenge the status quo to build financial tools that were previously impossible.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Global Reach Section -->
+        <section class="a-reach s-infra reveal">
+            <div class="s-container">
+                <div class="s-infra-grid">
+                    <div class="s-infra-content">
+                        <span class="s-badge" style="background: rgba(139, 92, 246, 0.1); color: #8b5cf6;">Global
+                            Impact</span>
+                        <h1>Payment Gateway Without <span>Borders.</span></h1>
+                        <p>Our infrastructure is designed for a global economy. We bridge the gap between local payment
+                            methods and international commerce.</p>
+
+                        <div class="s-infra-row">
+                            <div class="s-infra-item">
+                                <div class="s-infra-icon" style="color: #6366f1;"><ion-icon
+                                        name="globe-outline"></ion-icon></div>
+                                <h3>180+ Countries</h3>
+                                <p>Supporting businesses on every continent with localized processing.</p>
+                            </div>
+                            <div class="s-infra-item">
+                                <div class="s-infra-icon" style="color: #6366f1;"><ion-icon
+                                        name="card-outline"></ion-icon></div>
+                                <h3>100+ Currencies</h3>
+                                <p>Multi-currency settlement and automated conversion for global scale.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="s-infra-visual reveal-right">
+                        <img src="toWEBP (21)/Mockup-2.webp" alt="Global Reach" class="standard-service-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- New Section 1: Engineering Excellence -->
+        <section class="service-standard-section">
+            <div class="service-standard-container">
+                <div class="service-standard-visual reveal-left">
+                    <img src="toWEBP (21)/serv1.webp" alt="Engineering" class="standard-service-img">
+                </div>
+                <div class="service-standard-content stagger-reveal">
+                    <span class="service-standard-subtitle">TECHNOLOGY</span>
+                    <h2 class="service-standard-title">Built for Developers, by Developers</h2>
+                    <p class="service-standard-desc">Our platform is architected for maximum uptime and scalability. We provide robust APIs and comprehensive documentation to ensure seamless integration for any enterprise, from startups to global conglomerates.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Section 2: Design Philosophy -->
+        <section class="service-standard-section">
+            <div class="service-standard-container">
+                <div class="service-standard-content stagger-reveal">
+                    <span class="service-standard-subtitle">DESIGN</span>
+                    <h2 class="service-standard-title">Intuitive by Design</h2>
+                    <p class="service-standard-desc">We believe that financial tools should be as beautiful as they are functional. Our user-centric design philosophy ensures that every interaction is smooth, intuitive, and efficient, reducing the cognitive load for your team.</p>
+                </div>
+                <div class="service-standard-visual reveal-right">
+                    <img src="toWEBP (21)/Mockup-Phone2.webp" alt="Design" class="standard-service-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- New Section 3: Security & Trust -->
+        <section class="service-standard-section">
+            <div class="service-standard-container">
+                <div class="service-standard-visual reveal-left">
+                    <img src="toWEBP (21)/app-1.webp" alt="Security" class="standard-service-img">
+                </div>
+                <div class="service-standard-content stagger-reveal">
+                    <span class="service-standard-subtitle">SECURITY</span>
+                    <h2 class="service-standard-title">Uncompromising Trust</h2>
+                    <p class="service-standard-desc">Security isn't just a feature; it's our foundation. We employ multi-layered encryption, biometric authentication, and real-time AI threat monitoring to protect every single byte of your financial data.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Section 4: Future Vision -->
+        <section class="service-standard-section">
+            <div class="service-standard-container">
+                <div class="service-standard-content stagger-reveal">
+                    <span class="service-standard-subtitle">VISION</span>
+                    <h2 class="service-standard-title">Pioneering the Next Frontier</h2>
+                    <p class="service-standard-desc">From digital assets to decentralized finance infrastructure, we are constantly exploring the latest technologies to stay ahead of the curve and lead the future of global money movement.</p>
+                </div>
+                <div class="service-standard-visual reveal-right">
+                    <img src="toWEBP (21)/page-5.webp" alt="Future Vision" class="standard-service-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Join Team Section / CTA -->
+        <section class="a-cta">
+            <div class="s-container">
+                <div class="a-cta-card">
+                    <div class="a-cta-content">
+                        <h1>Join the Mission to <span>Reshape Finance.</span></h1>
+                        <p>We're always looking for talented individuals who are passionate about technology and
+                            financial inclusion.</p>
+                        <div class="a-cta-btns">
+                            <a href="404index.html" class="dashboard-btn">View Careers</a>
+                            <a href="404index.html" class="login-btn">Contact Us</a>
+                        </div>
+                    </div>
+                    <div class="a-cta-img-col">
+                        <img src="toWEBP (21)/choose-us.webp" alt="Team" class="a-cta-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="premium-footer">
+        <div class="footer-container">
+            <!-- Column 1: Brand & Info -->
+            <div class="footer-col brand-col">
+                <img src="assets/stacklylogo.webp" alt="Stackly footer logo" class="footer-logo">
+                <p class="footer-about">
+                    Stackly is a next-generation payment gateway infrastructure provider, empowering global commerce
+                    with lightning-fast unified processing and bank-grade security.
+                </p>
+                <div class="social-icons">
+                    <a href="404index.html"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="404index.html"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="404index.html"><ion-icon name="logo-instagram"></ion-icon></a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="Aboutus.html">About us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="ContactUs.html">Contact us</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact Info -->
+            <div class="footer-col">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <ion-icon name="location-outline"></ion-icon>
+                    <span>Aiswrya Complex, Coimbatore,<br>Tamil Nadu, India</span>
+                </div>
+                <div class="contact-item">
+                    <ion-icon name="call-outline"></ion-icon>
+                    <span>+91 98765 43210</span>
+                </div>
+                <div class="contact-item">
+                    <ion-icon name="mail-outline"></ion-icon>
+                    <span>hello@stackly.com</span>
+                </div>
+            </div>
+
+            <!-- Column 4: Newsletter -->
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Stay updated with the latest in payment technology.</p>
+                <form class="footer-form" onsubmit="event.preventDefault(); window.location.href='404.html';">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit"><ion-icon name="arrow-forward-outline"></ion-icon></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Stackly Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
